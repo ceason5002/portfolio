@@ -1,0 +1,17 @@
+<h1>Welcome — <%= @name %></h1>
+<p><%= @intro %></p>
+
+
+<h2>Contact</h2>
+<ul>
+    <li>Email: <%= @contact[:email] %></li>
+    <li>Phone: <%= @contact[:phone] %></li>
+    <li>Location: <%= @contact[:location] %></li>
+</ul>
+
+
+<h2>Social</h2>
+<ul>
+    <li><%= link_to 'GitHub', @social[:github], target: '_blank' %></li>
+    <li><%= link_to 'LinkedIn', @social[:linkedin], target: '_blank' %></li>
+</ul>

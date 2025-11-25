@@ -1,0 +1,15 @@
+/* Basic, professional styles */
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+
+header, footer { background: #f4f4f4; padding: 1rem; text-align: center; }
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+main { padding: 2rem; max-width: 800px; margin: auto; }
+
+.project { border-bottom: 1px solid #eee; padding: 1rem 0; }
